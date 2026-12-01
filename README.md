@@ -46,29 +46,12 @@ I’m learning and collaborating in the **Dada Devs Cohort 5** community. My con
 
 ## 📈 GitHub snapshot
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true&include_all_commits=true&count_private=true&hide=stars,contribs,issues&custom_title=Pull%20Requests&theme=tokyonight&hide_border=true" alt="Total pull requests for Mkonzo" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true&include_all_commits=true&count_private=true&hide=commits,stars,prs,issues&custom_title=Total%20Contributions&theme=tokyonight&hide_border=true" alt="Total contributions for Mkonzo" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true&include_all_commits=true&count_private=true&hide=commits,contribs,prs,issues&custom_title=Stars&theme=tokyonight&hide_border=true" alt="Stars for Mkonzo" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true&include_all_commits=true&count_private=true&hide=commits,contribs,stars,prs&custom_title=Issues&theme=tokyonight&hide_border=true" alt="Issues for Mkonzo" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mkonzo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for Mkonzo" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mkonzo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages used by Mkonzo" />
-</p>
+| View activity | Direct link |
+|---|---|
+| Pull requests | [View on GitHub](https://github.com/pulls?q=is%3Apr+author%3AMkonzo) |
+| Contributions | [View contribution graph](https://github.com/Mkonzo?tab=overview&from=2026-12-01) |
+| Stars | [View repositories](https://github.com/Mkonzo?tab=repositories) |
+| Issues | [View on GitHub](https://github.com/issues?q=is%3Aissue+author%3AMkonzo) |
 
 ## 📫 Connect
 
