@@ -39,18 +39,12 @@ I work across modern application development, product thinking, and user-centere
 
 ## 🤝 Community and learning
 
-I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I��m also considering starting a data science course.
+I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I’m also considering starting a data science course.
 
 - [View my contribution PR](https://github.com/DadaDevelopers/dada-devs-cohort-5/pull/3)
 - [Visit my cohort fork](https://github.com/Mkonzo/dada-devs-cohort-5)
 
 ## 📈 GitHub snapshot
-
-<p align="center">
-  <a href="https://github.com/Mkonzo?tab=overview">
-    <img src="https://github-readme-streak-stats.demolab.com?user=Mkonzo&theme=tokyonight&hide_border=true&hide_current_streak=false&hide_longest_streak=false" alt="Mkonzo's current and longest GitHub contribution streak" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/Mkonzo?tab=overview">
