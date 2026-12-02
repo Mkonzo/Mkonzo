@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:22D3EE&height=220&section=header&text=Mkonzo%20Shirlean&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=46&desc=Software%20Developer%20%7C%20Founder%20of%20SHIRVEX%20Technologies&descAlignY=62&descSize=17" alt="Mkonzo Shirlean, software developer and founder of SHIRVEX Technologies" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:22D3EE&height=220&section=header&text=Mkonzo%20Shirlean&fontSize=48&fontColor=F8FAFC&animation=fadeIn" alt="Mkonzo Shirlean" />
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 
 ## 👋 About me
 
-I’m a software developer who enjoys turning ideas into practical products. I’m the founder of **SHIRVEX Technologies**, and our mission is centered on **design, develop, and defend** — creating digital experiences that are beautiful, useful, and secure.
+I’m a software developer who enjoys turning ideas into practical products. I’m the founder of **SHIRVEX Technologies**, and our mission is centered on **design, develop, and defend** — creating useful, secure digital experiences.
 
-I work across modern application development, product thinking, and user-centered problem solving. I’m especially interested in Android, mobile experiences, full-stack work, and learning how to build systems that are reliable and thoughtfully designed.
+I work across modern application development, product thinking, and user-centered problem solving. I’m especially interested in Android, mobile experiences, full-stack work, and learning how to build better products.
 
 - 🚀 Building with **Kotlin, Flutter, Dart, JavaScript, and Python**
 - 🧠 Exploring **clean architecture, mobile app development, product design, and digital security**
@@ -26,10 +26,10 @@ I work across modern application development, product thinking, and user-centere
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Frontend & mobile**  
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **Backend & data**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
 ## ✨ Featured work
 
@@ -39,17 +39,29 @@ I work across modern application development, product thinking, and user-centere
 
 ## 🤝 Community and learning
 
-I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I’m also considering starting a **data science course** and am interested in exploring how data can help answer practical questions.
+I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I��m also considering starting a data science course.
 
 - [View my contribution PR](https://github.com/DadaDevelopers/dada-devs-cohort-5/pull/3)
 - [Visit my cohort fork](https://github.com/Mkonzo/dada-devs-cohort-5)
 
 ## 📈 GitHub snapshot
 
+<p align="center">
+  <a href="https://github.com/Mkonzo?tab=overview">
+    <img src="https://github-readme-streak-stats.demolab.com?user=Mkonzo&theme=tokyonight&hide_border=true&hide_current_streak=false&hide_longest_streak=false" alt="Mkonzo's current and longest GitHub contribution streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mkonzo?tab=overview">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mkonzo&theme=tokyo-night&hide_border=true" alt="Mkonzo's GitHub contribution activity graph" />
+  </a>
+</p>
+
 | View activity | Direct link |
 |---|---|
 | Pull requests | [View on GitHub](https://github.com/pulls?q=is%3Apr+author%3AMkonzo) |
-| Contributions | [View contribution graph](https://github.com/Mkonzo?tab=overview&from=2026-12-01) |
+| Contributions | [View contribution graph](https://github.com/Mkonzo?tab=overview) |
 | Stars | [View repositories](https://github.com/Mkonzo?tab=repositories) |
 | Issues | [View on GitHub](https://github.com/issues?q=is%3Aissue+author%3AMkonzo) |
 
