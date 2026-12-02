@@ -8,15 +8,17 @@
   <a href="https://github.com/Mkonzo"><img src="https://img.shields.io/badge/GitHub-Mkonzo-181717?style=flat-square&logo=github&logoColor=white" alt="Visit my GitHub profile" /></a>
 </p>
 
-<h3 align="center">Building useful digital experiences with clarity, code, and purpose.</h3>
+<h3 align="center">Software Developer · Aspiring Data Analyst · Founder of SHIRVEX Technologies</h3>
+<p align="center">Building useful digital experiences with clarity, code, and purpose.</p>
 
 ## 👋 About me
 
-I’m a software developer who enjoys turning ideas into practical products. I’m the founder of **SHIRVEX Technologies**, and our mission is centered on **design, develop, and defend** — creating useful, secure digital experiences.
+I’m a software developer who enjoys turning ideas into practical products, the founder of **SHIRVEX Technologies**, and an aspiring data analyst. SHIRVEX’s mission is centered on **design, develop, and defend** — creating useful, secure digital experiences.
 
-I work across modern application development, product thinking, and user-centered problem solving. I’m especially interested in Android, mobile experiences, full-stack work, and learning how to build better products.
+I work across application development and product thinking, and I’m growing my data skills to turn information into useful insights. I’m especially interested in Android, mobile experiences, full-stack development, analytics, and building better products.
 
 - 🚀 Building with **Kotlin, Flutter, Dart, JavaScript, and Python**
+- 📊 Growing toward **data analytics** and insight-driven problem solving
 - 🧠 Exploring **clean architecture, mobile app development, product design, and digital security**
 - 🎯 Focused on **practical solutions, strong UX, and learning by shipping**
 
@@ -39,25 +41,16 @@ I work across modern application development, product thinking, and user-centere
 
 ## 🤝 Community and learning
 
-I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I’m also considering starting a data science course.
+I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I’m also exploring a path into data science and analytics.
 
 - [View my contribution PR](https://github.com/DadaDevelopers/dada-devs-cohort-5/pull/3)
 - [Visit my cohort fork](https://github.com/Mkonzo/dada-devs-cohort-5)
 
-## 📈 GitHub snapshot
+## 📈 GitHub streak
 
 <p align="center">
-  <a href="https://github.com/Mkonzo?tab=overview">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mkonzo&theme=tokyo-night&hide_border=true" alt="Mkonzo's GitHub contribution activity graph" />
-  </a>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mkonzo&theme=tokyonight&hide_border=true" alt="Mkonzo's GitHub stats: current streak, longest streak, and total contributions" />
 </p>
-
-| View activity | Direct link |
-|---|---|
-| Pull requests | [View on GitHub](https://github.com/pulls?q=is%3Apr+author%3AMkonzo) |
-| Contributions | [View contribution graph](https://github.com/Mkonzo?tab=overview) |
-| Stars | [View repositories](https://github.com/Mkonzo?tab=repositories) |
-| Issues | [View on GitHub](https://github.com/issues?q=is%3Aissue+author%3AMkonzo) |
 
 ## 📫 Connect
 
