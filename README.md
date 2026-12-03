@@ -11,11 +11,11 @@
 <h3 align="center">Software Developer · Aspiring Data Analyst · Founder of SHIRVEX Technologies</h3>
 <p align="center">Building useful digital experiences with clarity, code, and purpose.</p>
 
-## 👋 About me
+## 🧭 About me
 
-I’m a software developer who enjoys turning ideas into practical products, the founder of **SHIRVEX Technologies**, and an aspiring data analyst. SHIRVEX’s mission is centered on **design, develop, and defend** — creating useful, secure digital experiences.
+I'm a software developer who enjoys turning ideas into practical products, the founder of **SHIRVEX Technologies**, and an aspiring data analyst. SHIRVEX’s mission is centered on **design, develop, and defend** — creating useful, secure digital experiences.
 
-I work across application development and product thinking, and I’m growing my data skills to turn information into useful insights. I’m especially interested in Android, mobile experiences, full-stack development, analytics, and building better products.
+I work across application development and product thinking, and I'm growing my data skills to turn information into useful insights. I'm especially interested in Android, mobile experiences, full-stack development, analytics, and building better products.
 
 - 🚀 Building with **Kotlin, Flutter, Dart, JavaScript, and Python**
 - 📊 Growing toward **data analytics** and insight-driven problem solving
@@ -33,26 +33,30 @@ I work across application development and product thinking, and I’m growing my
 **Backend & data**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
-## ✨ Featured work
+## 🧪 Featured work
 
 - **[Code Quiz App](https://github.com/Mkonzo/code_quiz_app)** — A Flutter/Dart quiz project focused on developer learning and practice.
 - **[Kotlin Room Database](https://github.com/Mkonzo/Kotlin_Room_Database)** — A Kotlin project exploring MVVM-style separation, repository layers, and data flow.
 - **[Kotlin learning projects](https://github.com/Mkonzo?tab=repositories&q=Kotlin_Week)** — Weekly exercises covering Kotlin basics, collections, OOP, async programming, and small apps.
 
-## 🤝 Community and learning
+## 🎓 Community and learning
 
-I’m learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I’m also exploring a path into data science and analytics.
+I'm learning and collaborating in the **Dada Devs Cohort 5** community. My contributor pull request is currently open and awaiting review. I'm also exploring a path into data science and analytics.
 
 - [View my contribution PR](https://github.com/DadaDevelopers/dada-devs-cohort-5/pull/3)
 - [Visit my cohort fork](https://github.com/Mkonzo/dada-devs-cohort-5)
 
-## 📈 GitHub streak
+## 📈 GitHub stats
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mkonzo&theme=github_dark" alt="Mkonzo GitHub statistics" />
+
+## 🔥 GitHub streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mkonzo&theme=tokyonight&hide_border=true" alt="Mkonzo's GitHub stats: current streak, longest streak, and total contributions" />
 </p>
 
-## 📫 Connect
+## 💬 Connect
 
 - **Email:** [shirlean262@gmail.com](mailto:shirlean262@gmail.com)
 - **LinkedIn:** [Mkonzo Shirlean](https://linkedin.com/in/mkonzo-shirlean-aa132b350/)
