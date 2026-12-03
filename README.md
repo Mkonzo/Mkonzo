@@ -48,7 +48,35 @@ I'm learning and collaborating in the **Dada Devs Cohort 5** community. My contr
 
 ## 📈 GitHub stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true" alt="Mkonzo's GitHub stats: total stars, commits, pull requests, issues, and rank" />
+<table border="1" cellpadding="10" cellspacing="0">
+  <tr>
+    <td colspan="2"><strong>Mkonzo Shirlean's GitHub Stats</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Public Repositories</strong></td>
+    <td align="right">53</td>
+  </tr>
+  <tr>
+    <td><strong>Total Stars Earned</strong></td>
+    <td align="right">0</td>
+  </tr>
+  <tr>
+    <td><strong>Total Commits (last year)</strong></td>
+    <td align="right">21</td>
+  </tr>
+  <tr>
+    <td><strong>Total PRs</strong></td>
+    <td align="right">1</td>
+  </tr>
+  <tr>
+    <td><strong>Total Issues</strong></td>
+    <td align="right">0</td>
+  </tr>
+  <tr>
+    <td><strong>Contributed to (last year)</strong></td>
+    <td align="right">0</td>
+  </tr>
+</table>
 
 ## 🔥 GitHub streak
 
