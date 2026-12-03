@@ -48,7 +48,7 @@ I'm learning and collaborating in the **Dada Devs Cohort 5** community. My contr
 
 ## 📈 GitHub stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true&theme=dark" alt="Mkonzo's GitHub stats including total stars, commits, pull requests, and issues" />
+<img src="https://github-readme-stats.vercel.app/api?username=Mkonzo&show_icons=true" alt="Mkonzo's GitHub stats: total stars, commits, pull requests, issues, and rank" />
 
 ## 🔥 GitHub streak
 
