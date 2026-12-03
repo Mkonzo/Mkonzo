@@ -48,35 +48,17 @@ I'm learning and collaborating in the **Dada Devs Cohort 5** community. My contr
 
 ## 📈 GitHub stats
 
-<table border="1" cellpadding="10" cellspacing="0">
-  <tr>
-    <td colspan="2"><strong>Mkonzo Shirlean's GitHub Stats</strong></td>
-  </tr>
-  <tr>
-    <td><strong>Public Repositories</strong></td>
-    <td align="right">53</td>
-  </tr>
-  <tr>
-    <td><strong>Total Stars Earned</strong></td>
-    <td align="right">0</td>
-  </tr>
-  <tr>
-    <td><strong>Total Commits (last year)</strong></td>
-    <td align="right">21</td>
-  </tr>
-  <tr>
-    <td><strong>Total PRs</strong></td>
-    <td align="right">1</td>
-  </tr>
-  <tr>
-    <td><strong>Total Issues</strong></td>
-    <td align="right">0</td>
-  </tr>
-  <tr>
-    <td><strong>Contributed to (last year)</strong></td>
-    <td align="right">0</td>
-  </tr>
+<!-- github-stats:start -->
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+  <tr><th colspan="2">Mkonzo Shirlean's GitHub Stats</th></tr>
+  <tr><td><strong>Public Repositories</strong></td><td align="right">53</td></tr>
+  <tr><td><strong>Total Stars Earned</strong></td><td align="right">60+</td></tr>
+  <tr><td><strong>Total Public Commits</strong></td><td align="right">150+</td></tr>
+  <tr><td><strong>Total PRs</strong></td><td align="right">4</td></tr>
+  <tr><td><strong>Total Issues</strong></td><td align="right">0</td></tr>
+  <tr><td><strong>Public Projects Contributed To</strong></td><td align="right">3</td></tr>
 </table>
+<!-- github-stats:end -->
 
 ## 🔥 GitHub streak
 
